@@ -1,0 +1,22 @@
+{
+  "files": {
+    ".github/CODEOWNERS": "fdff6e84864653efc8ecd1c5adaefa8f1421ed4b863065117223b6a43c166dbf",
+    ".github/PULL_REQUEST_TEMPLATE.md": "b063206187096b6777478921631700d64efb5d6cb4ff7d25f8c1bff9cab29059",
+    ".github/workflows/ci.yml": "d7a57a45884550712072d3fb461d9bf0f0e2f5c22982eae77fbc48c7d739df66",
+    ".github/workflows/pr-guard.yml": "b2b28d269cbcb8ec170b739f152b6c2eed6c786f2eb7540b5fd507b210a324b5",
+    "QInfoKernel/Frames.lean": "86993a48f6b110013df232f4c0315440220192f198ca36386b643c87c38cc0cc",
+    "T3Zauner.lean": "1e8b2a36a4066a2e2b7f9ac2a510d04ee2d593d2ab39a44fc1cd732878af6593",
+    "T3Zauner/Defs.lean": "29abff90c9cd7539889e4296d78d54deeea2e82272de3e5ea7cc2528097189cf",
+    "T3Zauner/Spec.lean": "f3d47bfc198086dd488f63baf3d1f93b961a8aa535e1aa42ad2765a744d2f903",
+    "T3Zauner/Subproblems.lean": "1794c45943f2a390d39df1237e1d39c27fba9609175cb083ecc326fee92af395",
+    "T3Zauner/Suggested.lean": "ac9d62e8861563855ffafcd1e9cf33821509a1e9ac0060288eabb3cb83ee4c1e",
+    "lake-manifest.json": "28878032d6d6767ca3e0df4e2450900fa04726a98c4475f497a75602cd57bb59",
+    "lakefile.toml": "880b11665b1451ae3f6bb2670dd96b5b8224509ef9b06ca779c7df85c507d5bb",
+    "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "scripts/subproblems.json": "10350b257334c912f150925b9b43d20a2183708a0aa88a56ae84170d67c04b78",
+    "scripts/verify_pr.py": "0688fb957f4f83cffcd0fd18f385360eb48671cce570b8628787eb6c24f25d8a"
+  },
+  "roadmap_bindings_sha256": "f3cad642f1d57f80d6c597a3abce23cbe136f70bfb3bda4949145ffc5aceda3a",
+  "schema_version": 3,
+  "subproblems_registry_sha256": "28e856619451b96135a6b4e0648bfe6c64eae7351a26b9bf98f66649c952c47c"
+}

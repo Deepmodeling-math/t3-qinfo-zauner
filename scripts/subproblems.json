@@ -1,0 +1,7 @@
+{
+  "repo": "Deepmodeling-math/t3-qinfo-zauner",
+  "root_module": "T3Zauner",
+  "schema_version": 1,
+  "subproblems": [],
+  "subproblems_file": "T3Zauner/Subproblems.lean"
+}

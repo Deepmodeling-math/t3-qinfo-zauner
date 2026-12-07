@@ -1,0 +1,22 @@
+name = "t3_qinfo_zauner"
+version = "0.1.0"
+keywords = ["math", "lean4", "quantum-information", "zauner", "sic-povm"]
+defaultTargets = ["QInfoKernel", "T3Zauner"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.1"
+
+[[lean_lib]]
+name = "QInfoKernel"
+roots = ["QInfoKernel.Frames"]
+
+[[lean_lib]]
+name = "T3Zauner"
+roots = ["T3Zauner"]

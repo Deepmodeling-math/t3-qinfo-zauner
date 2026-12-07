@@ -1,0 +1,153 @@
+{
+  "repo": "Deepmodeling-math/t3-qinfo-zauner",
+  "problem": "Zauner's Conjecture & Bos–Waldron Overlap Characterization for Weyl–Heisenberg SIC-POVMs (arXiv:2405.14123, arXiv:2501.03970)",
+  "tier": "T3-quantum-information",
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "spec_files": [
+    "QInfoKernel/Frames.lean",
+    "T3Zauner/Defs.lean",
+    "T3Zauner/Spec.lean",
+    "T3Zauner/Subproblems.lean",
+    "T3Zauner/Suggested.lean"
+  ],
+  "milestones": [
+    {
+      "id": "M1",
+      "tier_id": "tier1_d2_fiducial",
+      "title": "Exact Qubit (d = 2) Weyl–Heisenberg SIC Fiducial Vector",
+      "weight": 0.15,
+      "allow_disproof": false,
+      "disproof_decl": null,
+      "dominates_all": false,
+      "file": "T3Zauner/Proofs/M1_D2Fiducial.lean",
+      "depends_on": [],
+      "declarations": [
+        "T3Zauner.Proofs.tier1_d2_fiducial"
+      ],
+      "bindings": [
+        {
+          "target_prop": "T3Zauner.wh_sic_d2_stmt",
+          "proof_decl": "T3Zauner.Proofs.tier1_d2_fiducial",
+          "proof_aliases": [
+            "T3Zauner.Proofs.m1"
+          ],
+          "allow_disproof": false,
+          "disproof_decl": null,
+          "disproof_aliases": [],
+          "dominates_all": false,
+          "reduction_decls": [
+            "T3Zauner.Proofs.M1_reduce",
+            "T3Zauner.Proofs.m1_reduce"
+          ]
+        }
+      ],
+      "reductions": [],
+      "status": "OPEN",
+      "owner": null
+    },
+    {
+      "id": "M2",
+      "tier_id": "tier2_bos_waldron_necessity",
+      "title": "Bos–Waldron Theorem 2.1 Necessity (All Dimensions d ≥ 1)",
+      "weight": 0.2,
+      "allow_disproof": false,
+      "disproof_decl": null,
+      "dominates_all": false,
+      "file": "T3Zauner/Proofs/M2_BosWaldronNecessity.lean",
+      "depends_on": [],
+      "declarations": [
+        "T3Zauner.Proofs.tier2_bos_waldron_necessity"
+      ],
+      "bindings": [
+        {
+          "target_prop": "T3Zauner.wh_sic_bos_waldron_necessity_stmt",
+          "proof_decl": "T3Zauner.Proofs.tier2_bos_waldron_necessity",
+          "proof_aliases": [
+            "T3Zauner.Proofs.m2"
+          ],
+          "allow_disproof": false,
+          "disproof_decl": null,
+          "disproof_aliases": [],
+          "dominates_all": false,
+          "reduction_decls": [
+            "T3Zauner.Proofs.M2_reduce",
+            "T3Zauner.Proofs.m2_reduce"
+          ]
+        }
+      ],
+      "reductions": [],
+      "status": "OPEN",
+      "owner": null
+    },
+    {
+      "id": "M3",
+      "tier_id": "tier3_bos_waldron_sufficiency",
+      "title": "Bos–Waldron Theorem 2.1 Sufficiency (All Dimensions d ≥ 1)",
+      "weight": 0.2,
+      "allow_disproof": false,
+      "disproof_decl": null,
+      "dominates_all": false,
+      "file": "T3Zauner/Proofs/M3_BosWaldronSufficiency.lean",
+      "depends_on": [],
+      "declarations": [
+        "T3Zauner.Proofs.tier3_bos_waldron_sufficiency"
+      ],
+      "bindings": [
+        {
+          "target_prop": "T3Zauner.wh_sic_bos_waldron_sufficiency_stmt",
+          "proof_decl": "T3Zauner.Proofs.tier3_bos_waldron_sufficiency",
+          "proof_aliases": [
+            "T3Zauner.Proofs.m3"
+          ],
+          "allow_disproof": false,
+          "disproof_decl": null,
+          "disproof_aliases": [],
+          "dominates_all": false,
+          "reduction_decls": [
+            "T3Zauner.Proofs.M3_reduce",
+            "T3Zauner.Proofs.m3_reduce"
+          ]
+        }
+      ],
+      "reductions": [],
+      "status": "OPEN",
+      "owner": null
+    },
+    {
+      "id": "M4",
+      "tier_id": "tier4_zauner_open",
+      "title": "Zauner's Conjecture (All Finite Dimensions d ≥ 2, Proof or Disproof)",
+      "weight": 0.45,
+      "allow_disproof": true,
+      "disproof_decl": "T3Zauner.Proofs.tier4_zauner_open_disproof",
+      "dominates_all": true,
+      "file": "T3Zauner/Proofs/M4_ZaunerOpen.lean",
+      "depends_on": [],
+      "declarations": [
+        "T3Zauner.Proofs.tier4_zauner_open"
+      ],
+      "bindings": [
+        {
+          "target_prop": "T3Zauner.wh_sic_zauner_conjecture_stmt",
+          "proof_decl": "T3Zauner.Proofs.tier4_zauner_open",
+          "proof_aliases": [
+            "T3Zauner.Proofs.m4"
+          ],
+          "allow_disproof": true,
+          "disproof_decl": "T3Zauner.Proofs.tier4_zauner_open_disproof",
+          "disproof_aliases": [
+            "T3Zauner.Proofs.m4_disproof"
+          ],
+          "dominates_all": true,
+          "reduction_decls": [
+            "T3Zauner.Proofs.M4_reduce",
+            "T3Zauner.Proofs.m4_reduce"
+          ]
+        }
+      ],
+      "reductions": [],
+      "status": "OPEN",
+      "owner": null
+    }
+  ]
+}
